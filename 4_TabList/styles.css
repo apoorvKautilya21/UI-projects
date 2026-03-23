@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  overflow-y: auto;
+  background-color: lightgray;
+  min-height: 100vh;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  margin: 20px;
+}
+
+.tabs-list {
+  display: flex;
+  margin-bottom: 5px;
+  justify-content: center;
+  align-items: center;
+}
+
+.tab {
+  cursor: pointer;
+  padding: 10px;
+  border: 1px solid black;
+  background-color: white;
+  margin-bottom: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.tab:hover {
+  background-color: rgb(149, 148, 148);
+  color: white;
+}
+
+.active-tab {
+  background-color: rgb(128, 126, 126);
+  color: white;
+}

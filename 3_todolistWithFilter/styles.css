@@ -1,0 +1,105 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+  background-color: lightgray;
+  min-height: 100vh;
+  overflow-y: auto;
+}
+
+.container {
+  padding: 0 20px 50px 20px;
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  border: 1px solid black;
+}
+
+.heading-container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.clear-local {
+  background-color: lightcoral;
+  cursor: pointer;
+  padding: 5px 10px;
+}
+
+.todo-edit {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.text-box {
+  margin: 0;
+  padding: 10px;
+  flex: 3;
+}
+
+.add-todo {
+  padding: 10px;
+  background-color: lightgreen;
+  flex: 1;
+}
+
+.filter-list {
+  margin-top: 10px;
+  /* border: 1px solid green; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 10px;
+}
+
+.filter {
+  border: 1px solid black;
+  width: 100px;
+  text-align: center;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.todo-list {
+  width: 100%;
+}
+
+.todo-item {
+  margin-top: 10px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid black;
+}
+
+.todo-item p {
+  flex: 4;
+  margin: 0;
+  padding-left: 10px;
+}
+
+.edit-btn {
+  background-color: lightblue;
+  cursor: pointer;
+  padding: 5px 10px;
+  margin-right: 10px;
+}
+
+.delete-btn {
+  background-color: lightcoral;
+  cursor: pointer;
+  padding: 5px 10px;
+}
+
+.active-filter {
+  background-color: darkgreen;
+  color: white;
+}
